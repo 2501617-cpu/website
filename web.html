@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Raheelas Collection | Multani Karahi Suits</title>
+    <link rel="stylesheet" href="web.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="top-header">
+   
+    
+    
+    <div class="logo">
+        
+    <img src="logo.png.png" alt="Raheelas Collection Logo">
+     <h1>Raheelas Collection</h1><br>
+    <p>Premium Multani Karahi Suits</p>
+</div>
+
+
+    <div class="header-buttons">
+        <button onclick="openLogin()">Sign In</button>
+        <button onclick="toggleCart()">🛒 Cart (<span id="cartCount">0</span>)</button>
+    </div>
+</header>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#sho">Collections</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h2>Luxury Multani Karahi Embroidery</h2>
+        <p>Handcrafted • Traditional • Elegant</p>
+        <button onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">
+            Explore Collection
+        </button>
+    </div>
+</section>
+
+<!-- SHOP / PRODUCTS -->
+<section class="products" id="sho">
+
+    <h2 class="section-title">Handicraft Collection</h2>
+
+
+    <!-- PRODUCT 1 -->
+   <div class="handicraft-bg">
+        <h3>Traditional & Handmade</h3>
+    </div>
+    <div class="product-card">
+        <div class="product-images">
+            <img id="main-img-1" src="pic1.png">
+            <div class="thumbnail-images">
+                <img src="pic1.png" onclick="changeImage(1,this.src)">
+                <img src="pic3.png" onclick="changeImage(1,this.src)">
+                <img src="pic4.png" onclick="changeImage(1,this.src)">
+            </div>
+        </div>
+
+        <h3>Classic Karahi Suit</h3>
+        <p class="price">Rs. 8,500</p>
+        <button onclick="addToCart('Classic Karahi Suit',8500)">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 2 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="main-img-2" src="pic2.png">
+            <div class="thumbnail-images">
+                <img src="pic2.png" onclick="changeImage(2,this.src)">
+                <img src="pic3.png" onclick="changeImage(2,this.src)">
+                <img src="pic4.png" onclick="changeImage(2,this.src)">
+            </div>
+        </div>
+
+        <h3>Luxury Karahi Suit</h3>
+        <p class="price">Rs. 12,000</p>
+        <button onclick="addToCart('Luxury Karahi Suit',12000)">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="main-img-3" src="pic5.png">
+            <div class="thumbnail-images">
+                <img src="pic5.png" onclick="changeImage(3,this.src)">
+                <img src="pic6.png" onclick="changeImage(3,this.src)">
+                <img src="pic7.png" onclick="changeImage(3,this.src)">
+            </div>
+        </div>
+
+        <h3>Bridal Karahi Suit</h3>
+        <p class="price">Rs. 18,000</p>
+        <button onclick="addToCart('Bridal Karahi Suit',18000)">Add to Cart</button>
+    </div>
+
+</section>
+<section class="heros">
+    <div class="hero-content">
+        <h2>Luxury Multani Karahi Embroidery</h2>
+        <p>Handcrafted • Traditional • Elegant</p>
+        <button onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">
+            Explore Collection
+        </button>
+    </div>
+</section>
+
+<!-- SHOP / PRODUCTS -->
+<section class="products" id="shop">
+
+    <!-- PRODUCT 1 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="main-img-4" src="pic1.png">
+            <div class="thumbnail-images">
+                <img src="pic1.png" onclick="changeImage(4,this.src)">
+                <img src="pic3.png" onclick="changeImage(4,this.src)">
+                <img src="pic4.png" onclick="changeImage(4,this.src)">
+            </div>
+        </div>
+
+        <h3>Classic Karahi Suit</h3>
+        <p class="price">Rs. 8,500</p>
+        <button onclick="addToCart('Classic Karahi Suit',8500)">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 2 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="main-img-5" src="pic2.png">
+            <div class="thumbnail-images">
+                <img src="pic2.png" onclick="changeImage(5,this.src)">
+                <img src="pic3.png" onclick="changeImage(5,this.src)">
+                <img src="pic4.png" onclick="changeImage(5,this.src)">
+            </div>
+        </div>
+
+        <h3>Luxury Karahi Suit</h3>
+        <p class="price">Rs. 12,000</p>
+        <button onclick="addToCart('Luxury Karahi Suit',12000)">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="main-img-6" src="pic5.png">
+            <div class="thumbnail-images">
+                <img src="pic5.png" onclick="changeImage(6,this.src)">
+                <img src="pic6.png" onclick="changeImage(6,this.src)">
+                <img src="pic7.png" onclick="changeImage(6,this.src)">
+            </div>
+        </div>
+
+        <h3>Bridal Karahi Suit</h3>
+        <p class="price">Rs. 18,000</p>
+        <button onclick="addToCart('Bridal Karahi Suit',18000)">Add to Cart</button>
+    </div>
+        <!-- PRODUCT 4 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="main-img-7" src="pic5.png">
+            <div class="thumbnail-images">
+                <img src="pic5.png" onclick="changeImage(7,this.src)">
+                <img src="pic6.png" onclick="changeImage(7,this.src)">
+                <img src="pic7.png" onclick="changeImage(7,this.src)">
+            </div>
+        </div>
+
+        <h3>Bridal Karahi Suit</h3>
+        <p class="price">Rs. 18,000</p>
+        <button onclick="addToCart('Bridal Karahi Suit',18000)">Add to Cart</button>
+    </div>
+    <!-- PRODUCT 5 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="main-img-8" src="pic5.png">
+            <div class="thumbnail-images">
+                <img src="pic5.png" onclick="changeImage(8,this.src)">
+                <img src="pic6.png" onclick="changeImage(8,this.src)">
+                <img src="pic7.png" onclick="changeImage(8,this.src)">
+            </div>
+        </div>
+
+        <h3>Bridal Karahi Suit</h3>
+        <p class="price">Rs. 18,000</p>
+        <button onclick="addToCart('Bridal Karahi Suit',18000)">Add to Cart</button>
+    </div>
+        <!-- PRODUCT 6 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="main-img-9" src="pic5.png">
+            <div class="thumbnail-images">
+                <img src="pic5.png" onclick="changeImage(9,this.src)">
+                <img src="pic6.png" onclick="changeImage(9,this.src)">
+                <img src="pic7.png" onclick="changeImage(9,this.src)">
+            </div>
+        </div>
+
+        <h3>Bridal Karahi Suit</h3>
+        <p class="price">Rs. 18,000</p>
+        <button onclick="addToCart('Bridal Karahi Suit',18000)">Add to Cart</button>
+    </div>
+        <!-- PRODUCT 7 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="main-img-10" src="pic5.png">
+            <div class="thumbnail-images">
+                <img src="pic5.png" onclick="changeImage(10,this.src)">
+                <img src="pic6.png" onclick="changeImage(10,this.src)">
+                <img src="pic7.png" onclick="changeImage(10,this.src)">
+            </div>
+        </div>
+
+        <h3>Bridal Karahi Suit</h3>
+        <p class="price">Rs. 18,000</p>
+        <button onclick="addToCart('Bridal Karahi Suit',18000)">Add to Cart</button>
+    </div>
+        <!-- PRODUCT 8 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="main-img-11" src="pic5.png">
+            <div class="thumbnail-images">
+                <img src="pic5.png" onclick="changeImage(11,this.src)">
+                <img src="pic6.png" onclick="changeImage(11,this.src)">
+                <img src="pic7.png" onclick="changeImage(11,this.src)">
+            </div>
+        </div>
+
+        <h3>Bridal Karahi Suit</h3>
+        <p class="price">Rs. 18,000</p>
+        <button onclick="addToCart('Bridal Karahi Suit',18000)">Add to Cart</button>
+    </div>
+        <!-- PRODUCT 9 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="main-img-12" src="pic5.png">
+            <div class="thumbnail-images">
+                <img src="pic5.png" onclick="changeImage(12,this.src)">
+                <img src="pic6.png" onclick="changeImage(12,this.src)">
+                <img src="pic7.png" onclick="changeImage(12,this.src)">
+            </div>
+        </div>
+
+        <h3>Bridal Karahi Suit</h3>
+        <p class="price">Rs. 18,000</p>
+        <button onclick="addToCart('Bridal Karahi Suit',18000)">Add to Cart</button>
+    </div>
+        <!-- PRODUCT 10 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="main-img-13" src="pic5.png">
+            <div class="thumbnail-images">
+                <img src="pic5.png" onclick="changeImage(13,this.src)">
+                <img src="pic6.png" onclick="changeImage(13,this.src)">
+                <img src="pic7.png" onclick="changeImage(13,this.src)">
+            </div>
+        </div>
+
+        <h3>Bridal Karahi Suit</h3>
+        <p class="price">Rs. 18,000</p>
+        <button onclick="addToCart('Bridal Karahi Suit',18000)">Add to Cart</button>
+    </div>
+</section>
+
+<!-- CART MODAL -->
+<div id="cartModal" class="modal">
+    <div class="modal-box">
+        <h2>Your Cart</h2>
+
+        <ul id="cartItems"></ul>
+
+        <p><strong>Total:</strong> Rs. <span id="totalPrice">0</span></p>
+
+        <input type="text" id="userAddress" placeholder="Enter Delivery Address">
+
+        <button onclick="checkout()">Order on WhatsApp</button>
+        <button class="close" onclick="toggleCart()">Close</button>
+    </div>
+</div>
+
+<!-- LOGIN MODAL -->
+<div id="loginModal" class="modal">
+    <div class="modal-box">
+        <h2>User Sign In</h2>
+
+        <input type="text" id="username" placeholder="Your Name">
+        <input type="text" id="userphone" placeholder="Phone Number">
+
+        <button onclick="saveUser()">Sign In</button>
+        <button class="close" onclick="closeLogin()">Close</button>
+    </div>
+</div>
+<!-- REVIEW SECTION -->
+<div class="reviews">
+    <h4>Reviews</h4>
+    <ul class="review-list" id="review-list-1"></ul>
+
+    <button onclick="openReviewForm(1)">Write Review</button>
+
+    <!-- Review Form -->
+    <div class="review-form" id="review-form-1">
+        <input type="text" id="reviewer-name-1" placeholder="Your Name">
+        <input type="number" id="reviewer-rating-1" placeholder="Rating (1-5)" min="1" max="5">
+        <textarea id="reviewer-comment-1" placeholder="Write your review"></textarea>
+        <button onclick="submitReview(1)">Submit Review</button>
+        <button onclick="closeReviewForm(1)">Close</button>
+    </div>
+</div>
+<!-- FOOTER -->
+<footer>
+   <section class="footer-section" id="contact">
+
+    <div class="footer-container">
+
+        <!-- BRAND INFO -->
+        <div class="footer-box">
+            <h3>Raheelas Collection</h3>
+            <p>Premium Multani Karahi Handicraft</p>
+            <p>Handmade with love in Pakistan</p>
+        </div>
+
+        <!-- CONTACT INFO -->
+        <div class="footer-box">
+            <h4>Contact</h4>
+            <p>📞 +92 3XX XXXXXXX</p>
+            <p>✉️ raheelascollection@gmail.com</p>
+            <p>📍 Pakistan</p>
+        </div>
+
+        <!-- SOCIAL LINKS -->
+        <div class="footer-box">
+            <h4>Follow Us</h4>
+
+            <div class="social-links">
+                <a href="https://www.instagram.com" target="_blank">Instagram</a>
+                <a href="https://www.facebook.com" target="_blank">Facebook</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="foot">
+    <p>© 2026 Raheelas Collection</p>
+    <p>Handmade Multani Karahi | Pakistan</p>
+</section>
+</footer>
+
+<script src="web.js"></script>
+</body>
+</html>
